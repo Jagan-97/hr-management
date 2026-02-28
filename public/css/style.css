@@ -1,0 +1,251 @@
+:root {
+  --primary: #4e73df;
+  --success: #1cc88a;
+  --info: #36b9cc;
+  --warning: #f6c23e;
+  --danger: #e74a3b;
+  --dark: #5a5c69;
+  --sidebar-width: 250px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f8f9fc;
+  margin: 0;
+}
+
+/* Login Page */
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #4e73df 0%, #224abe 100%);
+}
+
+.login-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 40px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+}
+
+.login-card h2 {
+  text-align: center;
+  color: var(--primary);
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: var(--sidebar-width);
+  height: 100vh;
+  background: linear-gradient(180deg, #4e73df 10%, #224abe 100%);
+  padding-top: 0;
+  z-index: 100;
+  overflow-y: auto;
+}
+
+.sidebar .brand {
+  padding: 20px;
+  text-align: center;
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+.sidebar .brand h4 {
+  color: #fff;
+  margin: 0;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.sidebar .nav-items {
+  padding: 15px 0;
+}
+
+.sidebar .nav-item {
+  display: block;
+  padding: 12px 24px;
+  color: rgba(255,255,255,0.8);
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+  border-left: 3px solid transparent;
+}
+
+.sidebar .nav-item:hover,
+.sidebar .nav-item.active {
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+  border-left-color: #fff;
+}
+
+.sidebar .nav-item i {
+  width: 20px;
+  margin-right: 10px;
+  text-align: center;
+}
+
+/* Main content */
+.main-content {
+  margin-left: var(--sidebar-width);
+  padding: 24px;
+  min-height: 100vh;
+}
+
+/* Top bar */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e3e6f0;
+}
+
+.top-bar h1 {
+  font-size: 1.5rem;
+  color: var(--dark);
+  margin: 0;
+  font-weight: 600;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.user-info .badge {
+  font-size: 0.75rem;
+}
+
+/* Stat cards */
+.stat-card {
+  border-radius: 10px;
+  padding: 24px;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.stat-card .stat-icon {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 2.5rem;
+  opacity: 0.3;
+}
+
+.stat-card .stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.stat-card .stat-label {
+  font-size: 0.85rem;
+  opacity: 0.9;
+  margin-top: 4px;
+}
+
+.bg-primary-gradient { background: linear-gradient(135deg, #4e73df, #224abe); }
+.bg-success-gradient { background: linear-gradient(135deg, #1cc88a, #13855c); }
+.bg-warning-gradient { background: linear-gradient(135deg, #f6c23e, #dda20a); }
+.bg-danger-gradient { background: linear-gradient(135deg, #e74a3b, #be2617); }
+.bg-info-gradient { background: linear-gradient(135deg, #36b9cc, #258391); }
+
+/* Cards */
+.content-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.content-card .card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--dark);
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+/* Tables */
+.table th {
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  color: var(--dark);
+  border-top: none;
+}
+
+/* Status badges */
+.status-active { color: var(--success); font-weight: 600; }
+.status-inactive { color: var(--danger); font-weight: 600; }
+.status-pending { color: var(--warning); font-weight: 600; }
+.status-approved { color: var(--success); font-weight: 600; }
+.status-rejected { color: var(--danger); font-weight: 600; }
+.status-present { color: var(--success); font-weight: 600; }
+.status-absent { color: var(--danger); font-weight: 600; }
+.status-half-day { color: var(--warning); font-weight: 600; }
+
+/* Check in/out buttons */
+.check-btn {
+  padding: 16px 40px;
+  font-size: 1.1rem;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+/* Attendance status display */
+.attendance-status {
+  text-align: center;
+  padding: 30px;
+}
+
+.attendance-status .status-icon {
+  font-size: 4rem;
+  margin-bottom: 16px;
+}
+
+.attendance-status .status-text {
+  font-size: 1.2rem;
+  color: var(--dark);
+}
+
+/* Modal adjustments */
+.modal-header {
+  background: var(--primary);
+  color: #fff;
+  border-radius: 8px 8px 0 0;
+}
+
+.modal-header .btn-close {
+  filter: brightness(0) invert(1);
+}
+
+/* Alert toast */
+.toast-container {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 9999;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .sidebar { display: none; }
+  .main-content { margin-left: 0; }
+}
